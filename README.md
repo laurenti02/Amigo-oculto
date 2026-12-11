@@ -45,4 +45,4 @@ Para rodar o projeto localmente, basta seguir os seguintes passos:
 
 Desenvolvido por **Daiane Caroline Laurenti**, estudante de Análise e Desenvolvimento de Sistemas.
 
-[GitHub](https://github.com/laurenti02) · dlaurenti764@gmail.com
+[Portfólio](https://portfolio-daiane-wheat.vercel.app) · [GitHub](https://github.com/laurenti02) · dlaurenti764@gmail.com
