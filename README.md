@@ -1,5 +1,9 @@
 # Amigo Secreto
 
+> Sorteio de amigo secreto no navegador, com lista de nomes e reinício rápido.
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+
 Este é um projeto simples de **Amigo Secreto** onde os usuários podem adicionar nomes a uma lista, sortear um amigo secreto e, após o sorteio, limpar a lista para reiniciar o processo. A aplicação utiliza **HTML**, **CSS**, e **JavaScript** para criar uma interface responsiva e interativa.
 
 ## Funcionalidades
@@ -34,3 +38,11 @@ Para rodar o projeto localmente, basta seguir os seguintes passos:
 
    ```bash
    git clone https://github.com/seu-usuario/amigo-secreto.git
+
+---
+
+## Autoria
+
+Desenvolvido por **Daiane Caroline Laurenti**, estudante de Análise e Desenvolvimento de Sistemas.
+
+[GitHub](https://github.com/laurenti02) · dlaurenti764@gmail.com
